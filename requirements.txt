@@ -1,0 +1,6 @@
+streamlit
+beautifulsoup4
+requests
+python-dotenv
+langchain
+langchain-google-genai
